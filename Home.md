@@ -27,4 +27,8 @@ Das ist Code: `public int count = 0;`
 ***
 Darüber ist eine Horizontal Rule
 
-
+Darunter ist Code, bei welchem die Sprache definiert wurde
+```java
+public static void main(args[]){
+}
+```
